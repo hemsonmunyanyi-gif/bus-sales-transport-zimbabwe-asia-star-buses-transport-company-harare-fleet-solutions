@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Transfarm Africa Transport</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+    <div class="nav-left">
+        <img src="pictures bus/logo.jpg" alt="Company Logo" class="logo">
+        <span class="company-name">Transfarm Africa Transport</span>
+    </div>
+
+    <div class="nav-right">
+        <a href="#catalog">Catalog</a>
+        <a href="ASIASTAR TRANSFARM AFRICA COMPANY PROFILE 2025.pdf" download>Download PDF</a>
+        <button id="darkModeToggle">🌙</button>
+    </div>
+</nav>
+
+<!-- Hero Slider -->
+<section class="hero">
+    <div class="slider">
+        <img src="pictures bus/kwenda.jpg" class="slide active">
+        <img src="pictures bus/luxury.jpg" class="slide">
+        <img src="pictures bus/tenda.jpg" class="slide">
+    </div>
+    <div class="hero-text">
+        <h1>Premium Bus & Transport Solutions</h1>
+        <p>Trusted for over 20 years across Zimbabwe & Southern Africa</p>
+    </div>
+</section>
+
+<!-- Header -->
+<header>
+    <h2 class="deven">C/O Deven Engineering Pvt Ltd · 5 Barking Road · Willovale · Harare</h2>
+    <h2 class="contact">Frank Munyanyi · +263 778 044 252 / +263 715 383 336</h2>
+    <h3 class="agent">Agent for AsiaStar Buses, Sinotrucks & FAW Trucks</h3>
+</header>
+
+<!-- Catalog -->
+<section id="catalog" class="catalog">
+
+    <div class="bus-card">
+        <h2>YBL 6130T · 72 Seater</h2>
+        <p class="price">$180,000 · All Inclusive</p>
+        <p class="description">Front engine · AC · LCD Screens · Wi-Fi · Fridge</p>
+    </div>
+
+    <div class="bus-card">
+        <h2>YBL 6140T · 77 Seater</h2>
+        <p class="price">$195,000 · All Inclusive</p>
+        <p class="description">Front engine · AC · LCD Screens · Wi-Fi · Fridge</p>
+    </div>
+
+    <div class="bus-card">
+        <h2>YBL 6129T · 67 Seater</h2>
+        <p class="price">$180,000 · All Inclusive</p>
+        <p class="description">Front engine · AC · LCD Screens · Wi-Fi</p>
+    </div>
+
+    <div class="bus-card">
+        <h2>YBL 6148T · Luxury Coach</h2>
+        <p class="price">$245,000 · All Inclusive</p>
+        <p class="description">Rear engine · Luxury interior · AC</p>
+    </div>
+
+    <div class="bus-card">
+        <h2>Caravan · 18 Seater</h2>
+        <p class="price">$29,000 · All Inclusive</p>
+        <p class="description">Reliable · Fit for Zimbabwe roads</p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© Transfarm Africa Transport Pvt Ltd · All Rights Reserved</p>
+</footer>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/263778044252" class="whatsapp-button" target="_blank">
+    💬
+</a>
+
+<!-- Slider Script -->
+<script>
+let slides = document.querySelectorAll('.slide');
+let index = 0;
+
+setInterval(() => {
+    slides[index].classList.remove('active');
+    index = (index + 1) % slides.length;
+    slides[index].classList.add('active');
+}, 3000);
+
+/* Dark Mode */
+const toggle = document.getElementById('darkModeToggle');
+toggle.addEventListener('click', () => {
+    document.body.classList.toggle('dark-mode');
+});
+</script>
+
+</body>
+</html>
